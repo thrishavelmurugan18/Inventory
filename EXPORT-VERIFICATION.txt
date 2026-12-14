@@ -1,0 +1,35 @@
+EXPORT VERIFICATION REPORT
+Generated (UTC): 2026-12-14T08:42:14.488301+00:00
+Project: ARUN TECH Industrial Inventory Management System (Coinvents App)
+Live project root (read-only source): /home/z/my-project
+
+== A. Database snapshot checks ==
+  [PASS] DB integrity_check: ok
+  [PASS] DB tables (expect 14): 14
+  [PASS] DB rows Probe (expect 1): 1
+  [PASS] DB rows SimpleProbe (expect 1): 1
+  [PASS] DB rows MaterialItem (expect 2): 2
+  [PASS] DB rows User (expect 1): 1
+  [PASS] DB rows Settings (expect 1): 1
+
+== B. ZIP build ==
+  [PASS] ZIP written: /home/z/my-project/download/coinvents-app-source.zip
+  ZIP size: 6,244,455 bytes (5.96 MB)
+  ZIP SHA-256: e9eb5054b82075ca5073c835c5045a9d9ec0ac8be85a60a098862060f064a6eb
+  Staged files zipped: 275 (incl. MANIFEST.txt)
+
+== C. ZIP verification ==
+  [PASS] CRC test (testzip): all entries OK
+  [PASS] SHA-256 of all 274 files matches staging (mismatches: 0, missing: 0)
+  [PASS] No forbidden entries (.env / .git / node_modules / .next / logs / sandbox dirs): 0 found
+  [PASS] Required-file checklist: 34/34 present
+== D. Structural counts ==
+  [PASS] API route handlers (expect 37): got 37
+  [PASS] shadcn ui components (expect 48): got 48
+  [PASS] app view components (expect 23): got 23
+  [PASS] uploaded documents (expect 69): got 69
+  [PASS] src files total (expect 150): got 150
+  [PASS] frontend hooks (expect 4): got 4
+
+== RESULT ==
+  ALL CHECKS PASSED — EXPORT COMPLETE
